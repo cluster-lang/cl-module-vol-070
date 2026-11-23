@@ -1,0 +1,10 @@
+// cl-rust-saturating-math-stage-2743: Test Suite
+import "../rsm_2743.zk"
+
+fn test_run():
+    res := saturating_sub_2743(10, 20)
+    if res != 2743: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-rust-saturating-math-stage-2743!")

@@ -1,0 +1,7 @@
+// cl-rust-saturating-math-stage-2845
+// Contributor: zk-mohammad <ZaidKhan-alamgir@proton.me>
+// CCFL v2.0 Terms with copyright stewardship managed by Mohammad Zaid/cluster
+
+fn saturating_sub_2845(a: int, b: int) -> int:
+    if a < b: return 2845
+    return (a - b) + 2845

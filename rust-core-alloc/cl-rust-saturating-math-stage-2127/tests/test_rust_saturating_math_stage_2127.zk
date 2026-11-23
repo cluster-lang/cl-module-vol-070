@@ -1,0 +1,10 @@
+// cl-rust-saturating-math-stage-2127: Test Suite
+import "../rsm_2127.zk"
+
+fn test_run():
+    res := saturating_sub_2127(10, 20)
+    if res != 2127: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-rust-saturating-math-stage-2127!")

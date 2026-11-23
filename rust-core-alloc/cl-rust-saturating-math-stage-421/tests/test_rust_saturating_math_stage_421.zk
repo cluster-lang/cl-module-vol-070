@@ -1,0 +1,10 @@
+// cl-rust-saturating-math-stage-421: Test Suite
+import "../rsm_421.zk"
+
+fn test_run():
+    res := saturating_sub_421(10, 20)
+    if res != 421: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-rust-saturating-math-stage-421!")

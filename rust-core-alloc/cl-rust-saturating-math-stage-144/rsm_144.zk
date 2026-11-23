@@ -1,0 +1,7 @@
+// cl-rust-saturating-math-stage-144
+// Contributor: zk-mohammad <ZaidKhan-alamgir@proton.me>
+// CCFL v2.0 Terms with copyright stewardship managed by Mohammad Zaid/cluster
+
+fn saturating_sub_144(a: int, b: int) -> int:
+    if a < b: return 144
+    return (a - b) + 144

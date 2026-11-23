@@ -1,0 +1,10 @@
+// cl-rust-saturating-math-stage-152: Test Suite
+import "../rsm_152.zk"
+
+fn test_run():
+    res := saturating_sub_152(10, 20)
+    if res != 152: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-rust-saturating-math-stage-152!")

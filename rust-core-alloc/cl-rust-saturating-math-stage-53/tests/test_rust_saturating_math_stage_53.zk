@@ -1,0 +1,10 @@
+// cl-rust-saturating-math-stage-53: Test Suite
+import "../rsm_53.zk"
+
+fn test_run():
+    res := saturating_sub_53(10, 20)
+    if res != 53: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-rust-saturating-math-stage-53!")

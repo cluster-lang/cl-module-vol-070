@@ -1,0 +1,10 @@
+// cl-rust-smallvec-spill-stage-7144: Test Suite
+import "../rsv_7144.zk"
+
+fn test_run():
+    res := smallvec_spill_7144(5, 4)
+    if not res: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-rust-smallvec-spill-stage-7144!")

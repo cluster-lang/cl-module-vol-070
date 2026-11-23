@@ -1,0 +1,10 @@
+// cl-rust-saturating-math-stage-2695: Test Suite
+import "../rsm_2695.zk"
+
+fn test_run():
+    res := saturating_sub_2695(10, 20)
+    if res != 2695: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-rust-saturating-math-stage-2695!")

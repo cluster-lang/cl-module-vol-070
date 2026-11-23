@@ -1,0 +1,10 @@
+// cl-rust-saturating-math-stage-428: Test Suite
+import "../rsm_428.zk"
+
+fn test_run():
+    res := saturating_sub_428(10, 20)
+    if res != 428: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-rust-saturating-math-stage-428!")

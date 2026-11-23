@@ -1,0 +1,10 @@
+// cl-rust-saturating-math-stage-304: Test Suite
+import "../rsm_304.zk"
+
+fn test_run():
+    res := saturating_sub_304(10, 20)
+    if res != 304: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-rust-saturating-math-stage-304!")

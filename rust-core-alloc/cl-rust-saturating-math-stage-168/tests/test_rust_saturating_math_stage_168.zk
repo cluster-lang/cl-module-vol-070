@@ -1,0 +1,10 @@
+// cl-rust-saturating-math-stage-168: Test Suite
+import "../rsm_168.zk"
+
+fn test_run():
+    res := saturating_sub_168(10, 20)
+    if res != 168: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-rust-saturating-math-stage-168!")

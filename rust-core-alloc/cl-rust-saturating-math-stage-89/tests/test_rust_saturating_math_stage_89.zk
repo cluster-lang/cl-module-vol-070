@@ -1,0 +1,10 @@
+// cl-rust-saturating-math-stage-89: Test Suite
+import "../rsm_89.zk"
+
+fn test_run():
+    res := saturating_sub_89(10, 20)
+    if res != 89: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-rust-saturating-math-stage-89!")

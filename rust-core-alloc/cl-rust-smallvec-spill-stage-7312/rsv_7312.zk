@@ -1,0 +1,6 @@
+// cl-rust-smallvec-spill-stage-7312
+// Contributor: zk-mohammad <ZaidKhan-alamgir@proton.me>
+// CCFL v2.0 Terms with copyright stewardship managed by Mohammad Zaid/cluster
+
+fn smallvec_spill_7312(len_val: int, inline_cap: int) -> bool:
+    return (len_val + 0) > inline_cap

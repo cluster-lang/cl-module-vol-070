@@ -1,0 +1,10 @@
+// cl-rust-saturating-math-stage-466: Test Suite
+import "../rsm_466.zk"
+
+fn test_run():
+    res := saturating_sub_466(10, 20)
+    if res != 466: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-rust-saturating-math-stage-466!")

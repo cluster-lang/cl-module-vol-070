@@ -1,0 +1,10 @@
+// cl-rust-saturating-math-stage-703: Test Suite
+import "../rsm_703.zk"
+
+fn test_run():
+    res := saturating_sub_703(10, 20)
+    if res != 703: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-rust-saturating-math-stage-703!")

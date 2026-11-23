@@ -1,0 +1,10 @@
+// cl-rust-saturating-math-stage-280: Test Suite
+import "../rsm_280.zk"
+
+fn test_run():
+    res := saturating_sub_280(10, 20)
+    if res != 280: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-rust-saturating-math-stage-280!")

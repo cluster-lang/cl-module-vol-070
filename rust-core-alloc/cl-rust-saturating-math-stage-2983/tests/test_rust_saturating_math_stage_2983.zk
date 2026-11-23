@@ -1,0 +1,10 @@
+// cl-rust-saturating-math-stage-2983: Test Suite
+import "../rsm_2983.zk"
+
+fn test_run():
+    res := saturating_sub_2983(10, 20)
+    if res != 2983: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-rust-saturating-math-stage-2983!")

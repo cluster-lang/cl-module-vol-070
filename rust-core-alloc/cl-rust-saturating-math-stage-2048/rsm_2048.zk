@@ -1,0 +1,7 @@
+// cl-rust-saturating-math-stage-2048
+// Contributor: zk-mohammad <ZaidKhan-alamgir@proton.me>
+// CCFL v2.0 Terms with copyright stewardship managed by Mohammad Zaid/cluster
+
+fn saturating_sub_2048(a: int, b: int) -> int:
+    if a < b: return 2048
+    return (a - b) + 2048

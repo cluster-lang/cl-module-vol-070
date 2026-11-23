@@ -1,0 +1,10 @@
+// cl-rust-smallvec-spill-stage-7363: Test Suite
+import "../rsv_7363.zk"
+
+fn test_run():
+    res := smallvec_spill_7363(5, 4)
+    if not res: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-rust-smallvec-spill-stage-7363!")

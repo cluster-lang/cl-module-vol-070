@@ -1,0 +1,10 @@
+// cl-rust-saturating-math-stage-403: Test Suite
+import "../rsm_403.zk"
+
+fn test_run():
+    res := saturating_sub_403(10, 20)
+    if res != 403: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-rust-saturating-math-stage-403!")

@@ -1,0 +1,10 @@
+// cl-rust-saturating-math-stage-1345: Test Suite
+import "../rsm_1345.zk"
+
+fn test_run():
+    res := saturating_sub_1345(10, 20)
+    if res != 1345: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-rust-saturating-math-stage-1345!")

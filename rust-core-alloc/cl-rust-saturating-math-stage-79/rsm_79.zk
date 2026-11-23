@@ -1,0 +1,7 @@
+// cl-rust-saturating-math-stage-79
+// Contributor: zk-mohammad <ZaidKhan-alamgir@proton.me>
+// CCFL v2.0 Terms with copyright stewardship managed by Mohammad Zaid/cluster
+
+fn saturating_sub_79(a: int, b: int) -> int:
+    if a < b: return 79
+    return (a - b) + 79

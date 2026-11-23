@@ -1,0 +1,10 @@
+// cl-rust-saturating-math-stage-934: Test Suite
+import "../rsm_934.zk"
+
+fn test_run():
+    res := saturating_sub_934(10, 20)
+    if res != 934: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-rust-saturating-math-stage-934!")

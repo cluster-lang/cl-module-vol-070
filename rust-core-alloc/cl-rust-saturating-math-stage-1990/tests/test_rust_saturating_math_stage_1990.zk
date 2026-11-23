@@ -1,0 +1,10 @@
+// cl-rust-saturating-math-stage-1990: Test Suite
+import "../rsm_1990.zk"
+
+fn test_run():
+    res := saturating_sub_1990(10, 20)
+    if res != 1990: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-rust-saturating-math-stage-1990!")

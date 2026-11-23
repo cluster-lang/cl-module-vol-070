@@ -1,0 +1,10 @@
+// cl-rust-saturating-math-stage-2214: Test Suite
+import "../rsm_2214.zk"
+
+fn test_run():
+    res := saturating_sub_2214(10, 20)
+    if res != 2214: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-rust-saturating-math-stage-2214!")

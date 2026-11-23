@@ -1,0 +1,10 @@
+// cl-rust-saturating-math-stage-846: Test Suite
+import "../rsm_846.zk"
+
+fn test_run():
+    res := saturating_sub_846(10, 20)
+    if res != 846: sys_exit(1)
+
+fn main():
+    test_run()
+    print("✓ All tests passed for cl-rust-saturating-math-stage-846!")
